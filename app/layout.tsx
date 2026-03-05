@@ -7,8 +7,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'FORGE - 锻造你的极限',
-  description: '专业健身训练中心，提供力量训练、有氧运动、搏击课程等多元化训练项目。顶级教练团队，助你突破极限。',
+  title: '熊一只三岁生日快乐',
+  description: '熊一只三岁啦！记录宝宝成长的可爱瞬间，一起为熊一只送上最暖心的生日祝福。',
   generator: 'v0.app',
   icons: {
     icon: [
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: '#1a1a1a',
+  themeColor: '#ffe4f0',
   userScalable: true,
 }
 
